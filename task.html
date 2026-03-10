@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <button id="button-id">button</button>
+    <br>
+</body>
+<p id="p-id"></p>
+<script>
+    const button = document.getElementById("button-id");
+    const paragraph = document.getElementById("p-id");
+    var count = 0;
+    paragraph.innerText = count;
+    //console.log(button);
+    button.addEventListener('click', function() {
+        count++;
+        paragraph.innerText = count;
+        console.log('button-click');
+    });
+</script>
+
+</html>
